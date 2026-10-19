@@ -8,6 +8,10 @@ This project extends the Hackaday project to wirelessly communicate the EMG sign
 
 Why did I make this? Because it's cool. Also, current medical EMG procedures are more invasive and they hurt so this is a better (albeit less precise) alternative. 
 
+### Known Issues
+
+The device has no filtering to handle 60Hz signal, other than relying on CMRR. For this reason, a proper electrode contact is necessary (gel electrodes recommended). A future revision will incorporate a driven right leg circuit. 
+
 ### BOM
 
 |Ref                   |Qnty|Value                      |Cmp name                   |Footprint                                                     |Description                                                                                                           |Vendor |Link                                                                                                                                                |
